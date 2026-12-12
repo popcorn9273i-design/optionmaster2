@@ -1,0 +1,79 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --bg-canvas: #040710;
+  --bg-surface: #0e1422;
+  --bg-elevated: #111726;
+  --bg-recessed: #080c17;
+  --bg-subtle: #141c2e;
+  --border-hairline: #1e293b;
+  --border-hover: #283548;
+  --text-primary: #f8fafc;
+  --text-secondary: #90a1b9;
+  --text-muted: #64748b;
+  --bull: #00d294;
+  --bear: #ff667f;
+  --accent: #00d294;
+  --accent-teal: #2dd4bf;
+  --accent-soft: rgba(0, 210, 148, 0.14);
+  --accent-text: #34f5b5;
+  --indigo: #625fff;
+  --warn: #f59e0b;
+  color-scheme: dark;
+}
+
+html,
+body {
+  font-family: "Vazirmatn FD", "Vazirmatn", Tahoma, system-ui, sans-serif;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  background-color: var(--bg-canvas);
+  color: var(--text-primary);
+  font-feature-settings: "tnum" 1;
+}
+
+.t-num,
+table,
+th,
+td,
+.tabular-nums {
+  font-family: inherit;
+  font-variant-numeric: tabular-nums;
+  font-feature-settings: "tnum" 1;
+}
+
+/* Slim dark OLED-Slate terminal scrollbars */
+* {
+  scrollbar-width: thin;
+  scrollbar-color: #283548 #040710;
+}
+
+*::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+
+*::-webkit-scrollbar-track {
+  background: #040710;
+}
+
+*::-webkit-scrollbar-thumb {
+  background: #283548;
+  border-radius: 3px;
+}
+
+*::-webkit-scrollbar-thumb:hover {
+  background: #334155;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
+}
